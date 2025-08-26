@@ -20,3 +20,4 @@ if final_price != price:
     print(f"Discount applied! Final price: {final_price}")
 else:
     print(f"No discount applied. Price remains: {price}")
+gi
