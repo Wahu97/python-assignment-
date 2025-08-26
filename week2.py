@@ -21,5 +21,7 @@ my_list.sort()
 
 # Step 7: Find and print the index of 30
 index_of_30 = my_list.index(30)
+index_of_60 = my_list.index(60)
 print("Final list:", my_list)
 print("Index of 30:", index_of_30)
+print("index of 60", index_of_60)
